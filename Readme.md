@@ -1,10 +1,10 @@
-# 🤖 GenAI API Integration Assignment
+#  GenAI API Integration Assignment
 
-## 👤 Name: Prajwal B G
+## Name: Prajwal B G
 
 ---
 
-## 📌 Assignment Overview
+## Assignment Overview
 
 This assignment demonstrates the integration of multiple Generative AI APIs using Python.
 Each API is implemented in a separate Python file with proper structure and error handling.
@@ -13,17 +13,17 @@ Additionally, a **multi-API system** is developed that allows users to select di
 
 ---
 
-## 🚀 APIs Implemented
+## APIs Implemented
 
-* ✅ Groq API
-* ✅ Google Gemini API
-* ✅ Cohere API
-* ✅ Hugging Face API
-* ✅ Ollama (Local Model)
+* Groq API
+* Google Gemini API
+* Cohere API
+* Hugging Face API
+* Ollama (Local Model)
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 ai-api-integration/
@@ -45,9 +45,9 @@ ai-api-integration/
 
 ---
 
-## ⚙️ Setup Instructions
+## Setup Instructions
 
-### 1️⃣ Install Dependencies
+### 1️ Install Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -55,7 +55,7 @@ pip install -r requirements.txt
 
 ---
 
-### 2️⃣ Add API Keys
+### 2️ Add API Keys
 
 Create a `.env` file in the project directory and add:
 
@@ -73,7 +73,7 @@ HUGGINGFACE_API_KEY=your_key_here
 
 ---
 
-### 3️⃣ Run Individual Programs
+### 3️ Run Individual Programs
 
 Example:
 
@@ -90,7 +90,7 @@ Similarly, you can run:
 
 ---
 
-### 4️⃣ Run Multi API Program (Bonus Feature)
+### 4️ Run Multi API Program (Bonus Feature)
 
 ```bash
 python multi_api_query.py
@@ -104,7 +104,7 @@ python multi_api_query.py
 
 ---
 
-## 🧠 Key Concepts Learned
+## Key Concepts Learned
 
 * Integration of multiple AI APIs
 * Handling API keys securely using `.env`
@@ -115,7 +115,7 @@ python multi_api_query.py
 
 ---
 
-## ⚠️ Challenges Faced
+## Challenges Faced
 
 * Frequent model deprecation (Groq & Cohere)
 * Hugging Face API routing and access limitations
@@ -125,7 +125,7 @@ python multi_api_query.py
 
 ---
 
-## 🏁 Conclusion
+## Conclusion
 
 This assignment provided practical experience in integrating multiple Generative AI APIs into a single system.
 It improved understanding of API workflows, error handling, and real-world debugging.
